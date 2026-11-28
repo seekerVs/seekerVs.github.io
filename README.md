@@ -7,6 +7,13 @@
 
 <br>
 
+
+<p align="center">
+  <a href="https://github.com/seekerVs"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<br>
+
 ### About
 
 I build web applications and REST APIs, currently working on the back-end developer. I'm comfortable across the stack, deploy to Google Cloud Run, and use coding tools to move faster without cutting corners.
