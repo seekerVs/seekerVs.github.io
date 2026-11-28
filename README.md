@@ -16,7 +16,7 @@
 
 ### About
 
-I build web applications and REST APIs, currently working on the back-end developer. I'm comfortable across the stack, deploy to Google Cloud Run, and use coding tools to move faster without cutting corners.
+I build web applications and REST APIs, currently working on the back-end developer. I'm comfortable across the stack, utilize Google Cloud Platform services, and use coding tools to move faster without cutting corners.
 <br>
 
 ### Stack
